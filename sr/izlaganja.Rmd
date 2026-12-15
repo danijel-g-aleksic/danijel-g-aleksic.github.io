@@ -22,6 +22,10 @@ output:
 
 
 ## Конференције -- остала саопштења
+\textbf{[M64]}
+
+1. **Aleksić, D.G.,** Džamić, D., Milošević, B., & Obradović, M. (2026, December 11–12). *New Characterization of the Exponential Distribution Based on Order Statistics..* XVI Symposium "Mathematics and Applications", University of Belgrade, Faculty of Mathematics, Belgrade, Serbia. **[M64]** (presenting author: Aleksić, D. G.)
+<https://simpozijum.matf.bg.ac.rs/s2026/AleksicDanijel.pdf> 
 
 1. **Aleksić, D.G.** (2025, December 12–13). *Flexible MCAR testing for missing data with correlated response indicators.* XV Symposium "Mathematics and Applications", University of Belgrade, Faculty of Mathematics, Belgrade, Serbia. **[M64]**  
 <https://simpozijum.matf.bg.ac.rs/s2025/AleksicDanijel.pdf>

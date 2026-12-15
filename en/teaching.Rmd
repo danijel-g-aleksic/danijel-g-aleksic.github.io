@@ -26,7 +26,23 @@ Below are the practice materials for Mathematics 1, translated into English, cre
 
 [Tutorial 1: Algebraic Structures](m1Tutorials/m1Tutorial01.pdf)
 
-[Tutorial 2: Matrices and Determinants ](m1Tutorials/m1Tutorial02.pdf)
+[Tutorial 2: Matrices and Determinants](m1Tutorials/m1Tutorial02.pdf)
+
+[Tutorial 3:  Matrix Equations, the Rank of a Matrix](m1Tutorials/m1Tutorial03.pdf)
+
+[Tutorial 4: Systems of Linear Equations](m1Tutorials/m1Tutorial04.pdf)
+
+[Tutorial 5: Vector Spaces](m1Tutorials/m1Tutorial05.pdf)
+
+[Tutorial 6: The Plane](m1Tutorials/m1Tutorial06.pdf)
+
+[Tutorial 7: The Line](m1Tutorials/m1Tutorial07.pdf)
+
+[Tutorial 8: The Limit of a Sequence](m1Tutorials/m1Tutorial08.pdf)
+
+[Tutorial 9: Accumulation Points of Sequences](m1Tutorials/m1Tutorial09.pdf)
+
+[Tutorial 10: The Limit and Continuity of a Function](m1Tutorials/m1Tutorial10.pdf)
 
 ***
 

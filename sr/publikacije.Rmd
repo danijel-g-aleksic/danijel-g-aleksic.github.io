@@ -24,6 +24,8 @@ output:
 
 ## Радови објављени у научним часописима са рецензијом
 
+1. **Aleksić, D.G.,** Džamić, D., Milošević, B., & Obradović, M. (2026). Extending an order-statistic characterization of the exponential distribution. *Mathematica Slovaca.* **[M21]** IF2025=0.9 <https://doi.org/10.1515/ms-2026-0679>
+
 1. **Aleksić, D.G.**, & Milošević, B. (2024). To impute or not? Testing multivariate normality on incomplete dataset: revisiting the BHEP test. *Journal of Applied Statistics* 52(9), 1742–1759. **[M22]** IF2023=1.2 <https://doi.org/10.1080/02664763.2024.2438798>
 
 1. **Aleksić, D.** (2024). A novel test of missing completely at random: U-statistics-based approach. *Statistics*, 58(4), pp. 1004–1023. **[M22]** IF2023=1.2 <https://doi.org/10.1080/02331888.2024.2386361>
@@ -32,7 +34,6 @@ output:
 
 ## Препринти
 
-1. **Aleksić, D.G.,** Džamić, D., Milošević, B., & Obradović, M. (2026). Extending an Order-Statistic Characterization of the Exponential Distribution. <https://arxiv.org/abs/2607.13302>
 
 1. **Aleksić, D.** (2025). Testing MCAR via covariances: Extending the U-statistic framework to partially observed variables. <https://arxiv.org/abs/2501.05596>
 

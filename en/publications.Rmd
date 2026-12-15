@@ -24,6 +24,8 @@ output:
 
 ## Journal Articles
 
+1. **Aleksić, D.G.,** Džamić, D., Milošević, B., & Obradović, M. (2026). Extending an order-statistic characterization of the exponential distribution. *Mathematica Slovaca.* <https://doi.org/10.1515/ms-2026-0679>
+
 1. **Aleksić, D.G.**, & Milošević, B. (2024). To impute or not? Testing multivariate normality on incomplete dataset: revisiting the BHEP test. *Journal of Applied Statistics* 52(9), 1742–1759.  
 <https://doi.org/10.1080/02664763.2024.2438798>
 
@@ -34,9 +36,8 @@ output:
 <https://doi.org/10.1002/sta4.634>
 
 
-## Preprints
 
-1. **Aleksić, D.G.,** Džamić, D., Milošević, B., & Obradović, M. (2026). Extending an Order-Statistic Characterization of the Exponential Distribution. <https://arxiv.org/abs/2607.13302>
+## Preprints
 
 1. **Aleksić, D.** (2025). Testing MCAR via covariances: Extending the U-statistic framework to partially observed variables. <https://arxiv.org/abs/2501.05596>
 
